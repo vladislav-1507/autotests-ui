@@ -25,10 +25,20 @@ class CreateCourseFormComponent(BaseComponent):
             min_score: str
             ):
         self.create_course_title_input.fill(title)
+        expect(self.create_course_title_input).to_have_value(title)
+
         self.create_course_estimated_time_input.fill(estimated_time)
+        expect(self.create_course_estimated_time_input).to_have_value(estimated_time)
+
         self.create_course_description_textarea.fill(description)
+        expect(self.create_course_description_textarea).to_have_value(description)
+
         self.create_course_max_score_input.fill(max_score)
+        expect(self.create_course_max_score_input).to_have_value(max_score)
+
         self.create_course_min_score_input.fill(min_score)
+        expect(self.create_course_min_score_input).to_have_value(min_score)
+
 
     def check_visible(
             self,
