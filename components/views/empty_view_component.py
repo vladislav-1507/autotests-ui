@@ -11,9 +11,9 @@ class EmptyViewComponent(BaseComponent):
 
         self.identifier = identifier
 
-        self.icon = Icon(page, '{identifier}-empty-view-icon', 'EmptyView')
-        self.title = Text(page, '{identifier}-empty-view-title-text', 'EmptyView')
-        self.description = Text(page, '{identifier}-empty-view-description-text', 'EmptyView')
+        self.icon = Icon(page, '{identifier}-empty-view-icon', 'Icon')
+        self.title = Text(page, '{identifier}-empty-view-title-text', 'Title')
+        self.description = Text(page, '{identifier}-empty-view-description-text', 'Description')
 
     def check_visible(self, title: str, description: str):
         self.icon.check_visible(identifier=self.identifier)

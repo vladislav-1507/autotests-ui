@@ -18,15 +18,15 @@ class ImageUploadWidgetComponent(BaseComponent):
 
         self.identifier = identifier
 
-        self.preview_image = Image(page, '{identifier}-image-upload-widget-preview-image', 'ImageUpload')
+        self.preview_image = Image(page, '{identifier}-image-upload-widget-preview-image', 'Preview')
 
-        self.image_upload_info_icon = Icon(page, '{identifier}-image-upload-widget-info-icon', 'ImageUpload')
-        self.image_upload_info_title = Text(page, '{identifier}-image-upload-widget-info-title-text', 'ImageUpload')
-        self.image_upload_info_description = Text(page, '{identifier}-image-upload-widget-info-description-text', 'ImageUpload')
+        self.image_upload_info_icon = Icon(page, '{identifier}-image-upload-widget-info-icon', 'Image upload info')
+        self.image_upload_info_title = Text(page, '{identifier}-image-upload-widget-info-title-text', 'Image upload info title')
+        self.image_upload_info_description = Text(page, '{identifier}-image-upload-widget-info-description-text', 'Image upload info description')
 
-        self.upload_button = Button(page, '{identifier}-image-upload-widget-upload-button', 'ImageUpload')
-        self.remove_button = Button(page, '{identifier}-image-upload-widget-remove-button', 'ImageUpload')
-        self.upload_input = FileInput(page, '{identifier}-image-upload-widget-input', 'ImageUpload')
+        self.upload_button = Button(page, '{identifier}-image-upload-widget-upload-button', 'Upload image')
+        self.remove_button = Button(page, '{identifier}-image-upload-widget-remove-button', 'Remove image')
+        self.upload_input = FileInput(page, '{identifier}-image-upload-widget-input', 'Upload')
 
     # Проверяет отображение виджета в зависимости от наличия загруженного изображения
     def check_visible(self, is_image_uploaded: bool = False):

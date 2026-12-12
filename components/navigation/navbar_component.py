@@ -11,12 +11,12 @@ class NavbarComponent(BaseComponent):
         self.app_title = Text(
             page, 
             'navigation-navbar-app-title-text',
-            'Navbar'
+            'App title'
             )
         self.welcome_title = Text(
             page,
             'navigation-navbar-welcome-title-text',
-            'Navbar'
+            'Welcome title'
             )
 
     def check_visible(self, username: str):

@@ -17,17 +17,17 @@ class SidebarListItemComponent(BaseComponent):
         self.icon = Icon(
             page,
             '{identifier}-drawer-list-item-icon',
-            'Sidebar'
+            'Icon'
             )
         self.title = Text(
             page,
             '{identifier}-drawer-list-item-title-text',
-            'Sidebar'
+            'Title'
             )
         self.button = Button(
             page,
             '{identifier}-drawer-list-item-button',
-            'Sidebar'
+            'Button'
             )
 
     def check_visible(self, title: str):
